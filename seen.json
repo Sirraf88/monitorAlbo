@@ -10087,7 +10087,28 @@
   "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3232-del-30-11-2026/": "2026-12-01T05:48",
   "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3231-del-30-11-2026/": "2026-12-01T05:48",
   "https://www.aressardegna.it/ap/ccz-nuoro-pubblicazioni-spea-4-trim-2026/": "2026-12-01T05:48",
-  "https://www.aressardegna.it/ap/ccz-cagliari-pubblicazioni-spea-4-trim-2026/": "2026-12-01T05:48"
+  "https://www.aressardegna.it/ap/ccz-cagliari-pubblicazioni-spea-4-trim-2026/": "2026-12-01T05:48",
+  "https://www.asl3nuoro.it/ap/deliberazione-del-direttore-generale-asl-n-3-di-nuoro-n-1337-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.asl3nuoro.it/ap/determinazione-dirigenziale-n-462-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.asl3nuoro.it/ap/determinazione-dirigenziale-n-461-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.asl3nuoro.it/ap/avviso-interno-per-la-concessione-dei-permessi-retribuiti-finalizzati-a-garantire-il-diritto-allo-studio-150-ore-anno-2027-al-personale-dipendente-del-comparto-sanita-art-62-c/": "2026-12-01T10:00",
+  "https://www.aslogliastra.it/ap/indizione-selezione-pubblica-per-soli-titoli-per-lassunzione-a-tempo-pieno-e-determinato-di-dirigente-medico-disciplina-di-audiologia-e-foniatria/": "2026-12-01T10:00",
+  "https://www.aslmediocampidano.it/ap/determinazione-dirigenziale-n-494-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1091-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.aslsulcis.it/ap/ccz-cagliari-pubblicazioni-spea-4-trim-2026/": "2026-12-01T10:00",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1612-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1611-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1610-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1609-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.areus.sardegna.it/ap/deliberazione-del-direttore-generale-n-439-del-01-dicembre-2026/": "2026-12-01T10:00",
+  "https://www.areus.sardegna.it/ap/deliberazione-del-direttore-generale-n-438-del-01-dicembre-2026/": "2026-12-01T10:00",
+  "https://www.areus.sardegna.it/ap/deliberazione-del-direttore-generale-n-437-del-01-dicembre-2026/": "2026-12-01T10:00",
+  "https://www.areus.sardegna.it/ap/deliberazione-del-direttore-generale-n-436-del-01-dicembre-2026/": "2026-12-01T10:00",
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3252-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3251-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3250-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3249-del-01-12-2026/": "2026-12-01T10:00",
+  "https://www.aressardegna.it/ap/ccz-sassari-pubblicazioni-spea-4-trim-2026/": "2026-12-01T10:00"
  },
  "aziende_inizializzate": [
   "AOU Sassari",
@@ -70015,20 +70036,146 @@
    "dal": "30.11.2026",
    "al": "15.12.2026",
    "ver": 2
+  },
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3252-del-01-12-2026/": {
+   "oggetto": "Adesione, ex art. 54, comma 3, del D.lgs. n. 50/2016, all'Accordo Quadro Consip ID 2652, suddiviso in 10 lotti, per l'erogazione di servizi professionali tecnici e di supporto all'adozione del cloud e PMO per le Pubbliche Amministrazioni - Lotto 4 - CIG dell'accordo: 9876875F14 - CIG Derivato B267922498. Approvazione SAL n.5 relativo al periodo 1 ottobre 2025 - 31 marzo 2026",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3251-del-01-12-2026/": {
+   "oggetto": "ASL Oristano. Presa d'atto conferimento Incarico Provvisorio di Pediatria di Libera Scelta alla Dott.ssa Mazzoni Giulia, Ambito territoriale n. 5 - Distretto S.S. di Ales-Terralba. Art. 35 ACN PLS 18/12/2025.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.asl3nuoro.it/ap/deliberazione-del-direttore-generale-asl-n-3-di-nuoro-n-1337-del-01-12-2026/": {
+   "oggetto": "Assunzione a tempo determinato di n. 2 Dirigenti Veterinari – Disciplina Sanità Animale, presso la ASL di Nuoro.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3250-del-01-12-2026/": {
+   "oggetto": "Presa datto dei verbali dei Collegi Tecnici di valutazione di 2^ istanza per la verifica delle attività professionali svolte e dei risultati raggiunti dai Dirigenti dell'Area della Sanità Medici/Biologi/Psicologi/Veterinari di nuova assunzione al termine del primo quinquennio di servizio/al superamento del quindicesimo anno di esperienza professionale Asl n. 4 Ogliastra.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.asl3nuoro.it/ap/determinazione-dirigenziale-n-462-del-01-12-2026/": {
+   "oggetto": "L.R. 26/91. Contributo spese di viaggio e soggiorno per prestazioni sanitarie extra regione. Importo complessivo € 21.213,27. Non assoggettabile alla Legge 136/2010. Distretto di Siniscola. Anno 2026",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3249-del-01-12-2026/": {
+   "oggetto": "Nomina Collegio Tecnico per la verifica e la valutazione di 2^ istanza delle attività svolte e dei risultati raggiunti dai Dirigenti Medici di nuova assunzione al termine del primo quinquennio di servizio/al superamento del quindicesimo anno di esperienza professionale Asl n. 3 Nuoro",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.asl3nuoro.it/ap/determinazione-dirigenziale-n-461-del-01-12-2026/": {
+   "oggetto": "Liquidazione indennizzo ovini macellati per “Scrapie classica” di proprietà del Sig. C.L. Cod. Az.le IT028NU010.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.aressardegna.it/ap/ccz-sassari-pubblicazioni-spea-4-trim-2026/": {
+   "oggetto": "Comitato Consultivo Zonale di Sassari - Pubblicazioni incarichi a tempo indeterminato 4° trimestre 2026 di Specialistica Ambulatoriale per la ASL Sassari e la ASL Gallura. MODALITA' DI INVIO DELLA MANIFESTAZIONE DI INTERESSE: GLI SPECIALISTI AMBULATORIALI ASPIRANTI ALL'INCARICO DISPONIBILE, DEVONO COMUNICARE LA PROPRIA DISPONIBILITA' PENA ESCLUSIONE, TRAMITE PROCEDURA INFORMATICA SUL SITO: https://sai-sardegna.iscrizioneconcorsi.it ACCESSO MEDIANTE SPID o CIE. La procedura informatica per la presentazione della manifestazione di interesse sarà attiva a partire dalle ore 00:00 del 01.12.2026 e verrà automaticamente disattivata alle ore 23:59:59 del 15.12.2026. Dopo tale termine non sarà più possibile effettuare la compilazione online del modulo della manifestazione di interesse.",
+   "dal": "01.12.2026",
+   "al": "15.12.2026",
+   "ver": 2
+  },
+  "https://www.asl3nuoro.it/ap/avviso-interno-per-la-concessione-dei-permessi-retribuiti-finalizzati-a-garantire-il-diritto-allo-studio-150-ore-anno-2027-al-personale-dipendente-del-comparto-sanita-art-62-c/": {
+   "oggetto": "Avviso interno per la concessione dei permessi retribuiti finalizzati a garantire il “Diritto allo studio - 150 ore anno 2027” - al personale dipendente del comparto sanità, art. 62, CCNL 02/11/2022",
+   "dal": "01.12.2026",
+   "al": "15.12.2026",
+   "ver": 2
+  },
+  "https://www.aslogliastra.it/ap/indizione-selezione-pubblica-per-soli-titoli-per-lassunzione-a-tempo-pieno-e-determinato-di-dirigente-medico-disciplina-di-audiologia-e-foniatria/": {
+   "oggetto": "Indizione selezione pubblica, per soli titoli, per l’assunzione a tempo pieno e determinato di Dirigente Medico disciplina di Audiologia e Foniatria.",
+   "dal": "01.12.2026",
+   "al": "15.12.2026",
+   "ver": 2
+  },
+  "https://www.aslmediocampidano.it/ap/determinazione-dirigenziale-n-494-del-01-12-2026/": {
+   "oggetto": "Autorizzazione alla liquidazione dei compensi per l’incarico di collaborazione esterna in regime libero – professionale di Medico Specializzando in Radiodiagnostica per l’Azienda Socio Sanitaria del Medio Campidano.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.areus.sardegna.it/ap/deliberazione-del-direttore-generale-n-439-del-01-dicembre-2026/": {
+   "oggetto": "Decisione di contrarre e contestuale affidamento diretto sul MEPA, ai sensi dell’art. 17, comma 2, e dell’art. 50, comma 1, lett. b) del D.lgs. 36/2023, per il servizio di aggiornamento software di n. 50 tablet in uso alle postazioni medicalizzate AREUS, in favore della società PMB TECNO SRL, con sede legale in Via Chiusa n. 6 – 60027 Osimo (AN), P. IVA 02628300424. CIG. BDE1828AA0.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.areus.sardegna.it/ap/deliberazione-del-direttore-generale-n-438-del-01-dicembre-2026/": {
+   "oggetto": "Intervento di riqualificazione logistica e impiantistica del fabbricato sito in Via Monti Arqueri n. 3, Comune di Monserrato, da destinare alla sede della Postazione Medicalizzata 118 AREUS − Approvazione del Progetto Esecutivo; − Decisione di contrarre ai sensi dell’art. 17, comma 1 del D. lgs. 31 marzo 2023, n. 36. CUP: I64H24000520001.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.areus.sardegna.it/ap/deliberazione-del-direttore-generale-n-437-del-01-dicembre-2026/": {
+   "oggetto": "Fornitura e messa in opera di carpenteria metallica per realizzazione di un solaio presso la sede Direzionale AREUS di Via Oggiano a Nuoro e di telai metallici necessari per l’installazione dei gabbiotti per L'alloggiamento delle bombole dei gas medicinali a servizio delle postazioni 118 \"MIKE\" collocate sul territorio regionale di cui alla RdO esperita sulla piattaforma SardegnaCAT ai sensi dell’art. 50, comma 1, lettera a), del D.Lgs. 36/2023; Approvazione atti contabili relativi al S.A.L. n° 2; CUP: I12F26000040005 CIG: BB71BC8FF3.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1612-del-01-12-2026/": {
+   "oggetto": "Risoluzione unilaterale del rapporto di lavoro e contestuale collocamento a riposo con pensione di vecchiaia matricola n. XX676, con decorrenza dal 01.09.2027.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.areus.sardegna.it/ap/deliberazione-del-direttore-generale-n-436-del-01-dicembre-2026/": {
+   "oggetto": "Assunzione a tempo pieno ed indeterminato di un Dirigente Medico di Anestesia e Rianimazione iscritto nella graduatoria approvata con Determinazione Dirigenziale ARES n. 924 del 07/04/2025.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1611-del-01-12-2026/": {
+   "oggetto": "Fornitura in service di un sistema per la preparazione di citoinclusi da destinare al Laboratorio della SC di Anatomia Patologica del P.O. Businco. Importo complessivo pari a € 10.374,00 oltre Iva di Legge. Operatore Economico H.S. Hospital Service Srl. Spesa complessiva CIG 8462414CF0.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1610-del-01-12-2026/": {
+   "oggetto": "Affidamento, ai sensi dell’art. 50, comma 1, lett. b), del D. Lgs. n. 36/2023, avente ad oggetto la fornitura di Pacemaker bicamerale – SC Cardiologia e UTIC dell’ARNAS G Brotzu. Operatore Economico Abbott Medical Italia Srl. Spesa complessiva € 8.000,00 oltre iva di legge. CIG. BE03524014",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1609-del-01-12-2026/": {
+   "oggetto": "Sponsorizzazioni di cui all’atto n. 1590 del 26.11.2026. Affidamento, ai sensi dell’art. 50 comma 1, lett. b), del D. Lgs. n. 36/2023, dell’organizzazione del servizio di catering/banqueting in occasione del Corso Teorico-Pratico: Anestesia Loco-Regionale che si terrà nei giorni 09-10.12.2026 presso l’Aula di Anestesia sita al 5° piano del P.O. San Michele dell’ARNAS “G. Brotzu”. Operatore Economico Dispensa pasticceria bistro S.r.l. Importo complessivo € 500,00 Iva inclusa. CIG BDFD96E16B.",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1091-del-01-12-2026/": {
+   "oggetto": "PROMOZIONE DELLA SICUREZZA ALIMENTARE (Codici progetto: UP-07-2025- 32_SIAN; UP-07-2026-32_SIAN )",
+   "dal": "01.12.2026",
+   "al": "16.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/ccz-cagliari-pubblicazioni-spea-4-trim-2026/": {
+   "oggetto": "Pubblicazione Ulteriori informazioni Oggetto Comitato Consultivo Zonale di Cagliari - Pubblicazioni incarichi a tempo indeterminato 4° trimestre 2026 di Specialistica Ambulatoriale per la ASL Medio Campidano, la ASL Sulcis Iglesiente e la ASL Cagliari MODALITA' DI INVIO DELLA MANIFESTAZIONE DI INTERESSE: GLI SPECIALISTI AMBULATORIALI ASPIRANTI ALL'INCARICO DISPONIBILE, DEVONO COMUNICARE LA PROPRIA DISPONIBILITA' PENA ESCLUSIONE, TRAMITE PROCEDURA INFORMATICA SUL SITO: https://sai-sardegna.iscrizioneconcorsi.it ACCESSO MEDIANTE SPID o CIE. La procedura informatica per la presentazione della manifestazione di interesse sarà attiva a partire dalle ore 00:00 del 01.12.2026 e verrà automaticamente disattivata alle ore 23:59:59 del 15.12.2026. Dopo tale termine non sarà più possibile effettuare la compilazione online del modulo della manifestazione di interesse. In caso di richiesta di informazioni e chiarimenti utilizzare la funzione \"ASSISTENZA\" sul sito ISON L'avviso completo è consultabile sul sito di ARES Sardegna al seguente link: https://www.aressardegna.it/ap/ccz-cagliari-pubblicazioni-spea-4-trim-2026/",
+   "dal": "01.12.2026",
+   "al": "15.12.2026",
+   "ver": 2
   }
  },
  "ultima_lettura": {
-  "ASL 1 Sassari": "2026-12-01T05:48",
-  "ASL 2 Gallura": "2026-12-01T05:48",
-  "ASL 3 Nuoro": "2026-12-01T05:48",
-  "ASL 4 Ogliastra": "2026-12-01T05:48",
-  "ASL 5 Oristano": "2026-12-01T05:48",
-  "ASL 6 Medio Campidano": "2026-12-01T05:48",
-  "ASL 7 Sulcis Iglesiente": "2026-12-01T05:48",
-  "ASL 8 Cagliari": "2026-12-01T05:48",
-  "ARNAS G. Brotzu": "2026-12-01T05:48",
-  "AOU Sassari": "2026-12-01T05:48",
-  "AREUS": "2026-12-01T05:48",
-  "ARES Sardegna": "2026-12-01T05:48"
+  "ASL 1 Sassari": "2026-12-01T10:00",
+  "ASL 2 Gallura": "2026-12-01T10:00",
+  "ASL 3 Nuoro": "2026-12-01T10:00",
+  "ASL 4 Ogliastra": "2026-12-01T10:00",
+  "ASL 5 Oristano": "2026-12-01T10:00",
+  "ASL 6 Medio Campidano": "2026-12-01T10:00",
+  "ASL 7 Sulcis Iglesiente": "2026-12-01T10:00",
+  "ASL 8 Cagliari": "2026-12-01T10:00",
+  "ARNAS G. Brotzu": "2026-12-01T10:00",
+  "AOU Sassari": "2026-12-01T10:00",
+  "AREUS": "2026-12-01T10:00",
+  "ARES Sardegna": "2026-12-01T10:00"
  }
 }
