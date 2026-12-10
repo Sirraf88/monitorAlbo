@@ -10734,7 +10734,12 @@
   "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3329-del-09-12-2026/": "2026-12-10T06:07",
   "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3328-del-09-12-2026/": "2026-12-10T06:07",
   "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3327-del-09-12-2026/": "2026-12-10T06:07",
-  "https://www.aressardegna.it/ap/asl-oristano-conferimento-di-incarichi-a-tempo-determinato-di-assistenza-primaria-a-ciclo-di-scelta-distretto-oristano/": "2026-12-10T06:07"
+  "https://www.aressardegna.it/ap/asl-oristano-conferimento-di-incarichi-a-tempo-determinato-di-assistenza-primaria-a-ciclo-di-scelta-distretto-oristano/": "2026-12-10T06:07",
+  "https://www.asl5oristano.it/ap/determinazione-dirigenziale-n-1036-del-10-12-2026/": "2026-12-10T09:24",
+  "https://www.asl5oristano.it/ap/determinazione-dirigenziale-n-1035-del-10-12-2026/": "2026-12-10T09:24",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1647-del-10-12-2026/": "2026-12-10T09:24",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1646-del-10-12-2026/": "2026-12-10T09:24",
+  "https://www.arnasbrotzu.it/ap/rif-n-t-avviso-seduta-pubblica-procedura-aperta-informatizzata-per-la-fornitura-in-service-di-sistemi-di-disinfezione-armadi-di-stoccaggio-e-carrelli-di-trasporto-di-strumenti-endoscopici-flessi/": "2026-12-10T09:24"
  },
  "aziende_inizializzate": [
   "AOU Sassari",
@@ -74544,20 +74549,50 @@
    "dal": "09.12.2026",
    "al": "24.12.2026",
    "ver": 2
+  },
+  "https://www.asl5oristano.it/ap/determinazione-dirigenziale-n-1036-del-10-12-2026/": {
+   "oggetto": "Liquidazione contributo spese di viaggio e soggiorno in favore di diversi assistiti per prestazioni sanitarie relative all’anno 2026 fruite al di fuori del territorio regionale, ai sensi della L.R. 26/91.",
+   "dal": "10.12.2026",
+   "al": "",
+   "ver": 2
+  },
+  "https://www.asl5oristano.it/ap/determinazione-dirigenziale-n-1035-del-10-12-2026/": {
+   "oggetto": "Liquidazione contributo spese di viaggio e soggiorno in favore di diversi assistiti per prestazioni sanitarie relative all’anno 2026 fruite fuori del territorio regionale, ai sensi della L.R. 26/91.",
+   "dal": "10.12.2026",
+   "al": "",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1647-del-10-12-2026/": {
+   "oggetto": "Servizio somministrazione di prestazioni di lavoro – liquidazione emolumenti. Operatore Economico Gi Group S.p.A. Importo complessivo pari a € 1.737,70, Iva inclusa.",
+   "dal": "10.12.2026",
+   "al": "25.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1646-del-10-12-2026/": {
+   "oggetto": "Attivazione opzione di rinnovo annuale del contratto, di cui alla Determina n. 521/2025, avente ad oggetto la fornitura di introduttori peel – away da destinare alla SC Cardiologia Sala Pacemaker del PO San Michele. Ditta Fiab. Spesa complessiva del rinnovo € 7.970,00 oltre iva di legge. Cig B5FD3B0205.",
+   "dal": "10.12.2026",
+   "al": "25.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/rif-n-t-avviso-seduta-pubblica-procedura-aperta-informatizzata-per-la-fornitura-in-service-di-sistemi-di-disinfezione-armadi-di-stoccaggio-e-carrelli-di-trasporto-di-strumenti-endoscopici-flessi/": {
+   "oggetto": "Pubblicazione Ulteriori informazioni Oggetto Rif. N.T. – Avviso seduta pubblica. Procedura aperta informatizzata per la fornitura in service di sistemi di disinfezione, armadi di stoccaggio e carrelli di trasporto di strumenti endoscopici flessibili da destinarsi a diverse strutture dell’ARNAS “G. Brotzu” per cinque anni. Codice Cig BD7940F215. Con riferimento all’oggetto si comunica che in data 15.12.2026 alle ore 12.00 attraverso la piattaforma: https://www.webex.com/ , si svolgerà la seduta pubblica relativa alla “ Procedura aperta informatizzata per la fornitura in service di sistemi di disinfezione, armadi di stoccaggio e carrelli di trasporto di strumenti endoscopici flessibili da destinarsi a diverse strutture dell’ARNAS “G. Brotzu” per cinque anni . Codice Cig BD7940F215 ”, per l’apertura della Busta Amministrativa. Il link per prendere parte, in videoconferenza, alla seduta pubblica è il seguente: https://extra.webex.com/extra/j.php?MTID=mbaad04c65d31ec1d0d7a51e21ce3769f",
+   "dal": "10.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
   }
  },
  "ultima_lettura": {
-  "ASL 1 Sassari": "2026-12-10T06:07",
-  "ASL 2 Gallura": "2026-12-10T06:07",
-  "ASL 3 Nuoro": "2026-12-10T06:07",
-  "ASL 4 Ogliastra": "2026-12-10T06:07",
-  "ASL 5 Oristano": "2026-12-10T06:07",
-  "ASL 6 Medio Campidano": "2026-12-10T06:07",
-  "ASL 7 Sulcis Iglesiente": "2026-12-10T06:07",
-  "ASL 8 Cagliari": "2026-12-10T06:07",
-  "ARNAS G. Brotzu": "2026-12-10T06:07",
-  "AOU Sassari": "2026-12-10T06:07",
-  "AREUS": "2026-12-10T06:07",
-  "ARES Sardegna": "2026-12-10T06:07"
+  "ASL 1 Sassari": "2026-12-10T09:24",
+  "ASL 2 Gallura": "2026-12-10T09:24",
+  "ASL 3 Nuoro": "2026-12-10T09:24",
+  "ASL 4 Ogliastra": "2026-12-10T09:24",
+  "ASL 5 Oristano": "2026-12-10T09:24",
+  "ASL 6 Medio Campidano": "2026-12-10T09:24",
+  "ASL 7 Sulcis Iglesiente": "2026-12-10T09:24",
+  "ASL 8 Cagliari": "2026-12-10T09:24",
+  "ARNAS G. Brotzu": "2026-12-10T09:24",
+  "AOU Sassari": "2026-12-10T09:24",
+  "AREUS": "2026-12-10T09:24",
+  "ARES Sardegna": "2026-12-10T09:24"
  }
 }
