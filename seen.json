@@ -10814,7 +10814,22 @@
   "https://www.aressardegna.it/ap/selezione-pubblica-per-la-formulazione-di-una-graduatoria-da-utilizzare-per-lassunzione-con-contratto-di-lavoro-a-tempo-determinato-di-dirigenti-medici-disciplina-neurochirurgia-03348/": "2026-12-11T08:11",
   "https://www.aressardegna.it/ap/selezione-pubblica-riservata-ai-medici-specializzandi-iscritti-al-penultimo-e-ultimo-anno-di-scuola-di-specializzazione-disciplina-direzione-medica-presidio-ospedaliero-arnas-brotzu-03347/": "2026-12-11T08:11",
   "https://www.aressardegna.it/ap/asl-medio-campidano-avviso-pubblico-per-il-conferimento-di-incarichi-a-tempo-determinato-di-assistenza-primaria-a-ciclo-orario-dal-01-01-2027/": "2026-12-11T08:11",
-  "https://www.aressardegna.it/ap/asl-n-7-sulcis-iglesiente-avviso-pubblico-per-il-conferimento-di-incarichi-a-tempo-determinato-di-assistenza-primaria-a-ciclo-orario-dal-01-01-2027/": "2026-12-11T08:11"
+  "https://www.aressardegna.it/ap/asl-n-7-sulcis-iglesiente-avviso-pubblico-per-il-conferimento-di-incarichi-a-tempo-determinato-di-assistenza-primaria-a-ciclo-orario-dal-01-01-2027/": "2026-12-11T08:11",
+  "https://www.asl5oristano.it/ap/determinazione-dirigenziale-n-1046-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aslmediocampidano.it/ap/determinazione-dirigenziale-n-526-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1125-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1124-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1123-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1122-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1121-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1120-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1119-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1118-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1117-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1656-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1655-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1654-del-11-12-2026/": "2026-12-11T10:49",
+  "https://www.aressardegna.it/ap/deliberazione-del-direttore-generale-n-374-del-11-12-2026/": "2026-12-11T10:49"
  },
  "aziende_inizializzate": [
   "AOU Sassari",
@@ -75104,20 +75119,110 @@
    "dal": "10.12.2026",
    "al": "",
    "ver": 2
+  },
+  "https://www.asl5oristano.it/ap/determinazione-dirigenziale-n-1046-del-11-12-2026/": {
+   "oggetto": "Progetto -Su giardinu de sa limba-, fondi “TuLiS “- Tutela lingue Sarde - ex artt. 9 e 15 Legge n. 482/99, art. 10, comma 5 L.R. n. 22/2018 e art. 2, comma 13 L.R. n. 6/2012. Annualità 2025 – 2026 - 2027 DGR 38/13 del 17/07/2025 e DGR 42/70 del 07/08/2025. Autorizzazione liquidazione prestazioni rese al 30/11/2026 (cod. UP-05-2025-30).",
+   "dal": "11.12.2026",
+   "al": "",
+   "ver": 2
+  },
+  "https://www.aslmediocampidano.it/ap/determinazione-dirigenziale-n-526-del-11-12-2026/": {
+   "oggetto": "Rimborso spese per acquisto preparato per immunoterapia specifica: istanti diversi (2° SEMESTRE 2026).",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.aressardegna.it/ap/deliberazione-del-direttore-generale-n-374-del-11-12-2026/": {
+   "oggetto": "Procedura negoziata senza previa pubblicazione del Bando ai sensi dell'art. 76 del Codice dei Contratti - servizi CUP presso ASL Sassari, ASL Gallura, e servizi connessi di front office e back office per ASL Ogliastra, ASL Medio Campidano, ASL Cagliari, ARES e per la Gestione Liquidatoria ATS.",
+   "dal": "",
+   "al": "",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1656-del-11-12-2026/": {
+   "oggetto": "Affidamento, ai sensi dell’art. 50, comma 1, lett. b), del D. Lgs. n. 36/2023, avente ad oggetto la fornitura annuale, eventualmente rinnovabile per un ulteriore anno, di Catetere a palloncino per tamponamento e sanguinamento, da destinare alla S.C. Chirurgia Toracica del P.O. Businco dell’ARNAS “G. Brotzu”. Operatore Economico Olympus Italia S.r.l. Spesa complessiva annuale € 1.789,80 oltre IVA di Legge. CIG: BE2845A20C",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1655-del-11-12-2026/": {
+   "oggetto": "Revoca atto n. 1590 del 26.11.2026 e parziale rettifica atto n. 1609 del 01.12.2026.",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1654-del-11-12-2026/": {
+   "oggetto": "Codice Progetto: 2026_14. Autorizzazione di spesa: BSPROG-2026-22. Autorizzazione emissione fattura nei confronti della Società Roche S.p.A. di Monza per il contributo economico relativo alla sponsorizzazione per la realizzazione del progetto: “Implementazione della presa in carico della persona con sclerosi multipla alla luce delle innovazioni terapeutiche presso l’ARNAS G. Brotzu”.",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1125-del-11-12-2026/": {
+   "oggetto": "Approvazione dello Schema di Convenzione tra ARES SARDEGNA - Azienda Regionale della Salute e la Asl n. 7 del Sulcis Iglesiente per lo svolgimento dei tirocini formativi degli iscritti ai Corsi di Formazione Specifica in Medicina Generale",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1124-del-11-12-2026/": {
+   "oggetto": "Recepimento del finanziamento 2025 per il trattamento economico accessorio della dirigenza sanitaria. D.G.R. n. 41/27 del 07.08.2026. Codice progetto: UP-07-2025-TRAT_ACCES_DIR_SAN",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1123-del-11-12-2026/": {
+   "oggetto": "Recepimento del finanziamento regionale per lo smaltimento delle liste dattesa - Annualità 2025. D.G.R. n. 67/25 del 23.12.2025. Codice progetto: UP-07-2025-SMALT_LISTE_ATT",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1122-del-11-12-2026/": {
+   "oggetto": "Recepimento finanziamento prestazioni aggiuntive del personale - art. 4, comma 11, D.L. n. 202/2024 - Annualità 2025. Adempimenti connessi agli obiettivi del Direttore Generale e della S.C. Risorse Umane. Codice progetto UP-07-2025-PREST_AGG_PERS.",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1121-del-11-12-2026/": {
+   "oggetto": "Presa atto conferimento di n. 2 incarichi di lavoro autonomo, ai sensi dell'art. 7, comma 6, del D.lgs. n. 165/2001 per la figura di medici chirurghi specialisti, specializzandi, in quiescenza o laureati, in possesso dei requisiti per l'esercizio temporaneo della professione sanitaria, che intendono esercitare la professione in base a un titolo conseguito all'estero ai sensi dell'art. 15 del DL 30/03/2023 n. 34, da destinare alla S.C. Medicina e Chirurgia di Accettazione e d'Urgenza (MCAU) del P.O. Sirai e PPI del P.O. CTO di Iglesias della Asl Sulcis Iglesiente.",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1120-del-11-12-2026/": {
+   "oggetto": "Presa atto conferimento di n. 1 incarico di lavoro autonomo, ai sensi dell'art. 7, comma 6, del D.lgs. n. 165/2001, per la figura di medico chirurgo, da destinare alla S.C. Medicina e Chirurgia di Accettazione e d'Urgenza (MCAU) del P.O. Sirai di Carbonia e PPI del P.O. CTO di Iglesias della Asl Sulcis Iglesiente.",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1119-del-11-12-2026/": {
+   "oggetto": "Nomina componenti Collegio Tecnico di valutazione di 2^ istanza Area Sanità - discipline: GASTROENTEROLOGIA - SANITA' ANIMALE - per la verifica delle attività professionali svolte dai Dirigenti Medici/Veterinari, al termine del primo quinquennio di servizio o al superamento del quindicesimo anno di esperienza professionale - ASL SULCIS IGLESIENTE.",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1118-del-11-12-2026/": {
+   "oggetto": "Appalto per Servizio Attivo di Vigilanza Antincendio (SAVA) e gestione delle emergenze. Lotto 3 - ASL n. 5 Oristano, ASL n. 6 Medio Campidano e ASL n. 7 Sulcis. Contratto ponte per continuità del servizio e implementazione nuova squadra ASL Sulcis. Proroga al 31.12.2026 Presa d'atto della Determinazione Dirigenziale ARES Sardegna n. 1826 del 09/07/2026. CIG DERIVATO: BDC46CB931",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
+  },
+  "https://www.aslsulcis.it/ap/deliberazione-del-direttore-generale-n-1117-del-11-12-2026/": {
+   "oggetto": "Liquidazione franchigia sinistro n. 0378/2024 RIV 206 - Compagnia Assicurativa Berkshire Hathaway International Insurance Limited - Polizza Assicurativa n. 2023RCG00306 - 1212794",
+   "dal": "11.12.2026",
+   "al": "26.12.2026",
+   "ver": 2
   }
  },
  "ultima_lettura": {
-  "ASL 1 Sassari": "2026-12-11T08:11",
-  "ASL 2 Gallura": "2026-12-11T08:11",
-  "ASL 3 Nuoro": "2026-12-11T08:11",
-  "ASL 4 Ogliastra": "2026-12-11T08:11",
-  "ASL 5 Oristano": "2026-12-11T08:11",
-  "ASL 6 Medio Campidano": "2026-12-11T08:11",
-  "ASL 7 Sulcis Iglesiente": "2026-12-11T08:11",
-  "ASL 8 Cagliari": "2026-12-11T08:11",
-  "ARNAS G. Brotzu": "2026-12-11T08:11",
-  "AOU Sassari": "2026-12-11T08:11",
-  "AREUS": "2026-12-11T08:11",
-  "ARES Sardegna": "2026-12-11T08:11"
+  "ASL 1 Sassari": "2026-12-11T10:49",
+  "ASL 2 Gallura": "2026-12-11T10:49",
+  "ASL 3 Nuoro": "2026-12-11T10:49",
+  "ASL 4 Ogliastra": "2026-12-11T10:49",
+  "ASL 5 Oristano": "2026-12-11T10:49",
+  "ASL 6 Medio Campidano": "2026-12-11T10:49",
+  "ASL 7 Sulcis Iglesiente": "2026-12-11T10:49",
+  "ASL 8 Cagliari": "2026-12-11T10:49",
+  "ARNAS G. Brotzu": "2026-12-11T10:49",
+  "AOU Sassari": "2026-12-11T10:49",
+  "AREUS": "2026-12-11T10:49",
+  "ARES Sardegna": "2026-12-11T10:49"
  }
 }
