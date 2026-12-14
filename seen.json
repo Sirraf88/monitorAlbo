@@ -10940,7 +10940,13 @@
   "https://www.aressardegna.it/ap/pubblico-concorso-unificato-per-la-copertura-a-tempo-indeterminato-di-n-51-posti-di-tecnico-sanitario-di-radiologia-medica-da-destinare-alle-aziende-del-ssr-03365/": "2026-12-12T08:08",
   "https://www.aressardegna.it/ap/pubblico-concorso-unificato-per-la-copertura-a-tempo-indeterminato-di-n-403-posti-di-infermiere-area-professionisti-della-salute-e-funzionari-da-destinare-alle-aziende-del-ssr-03365/": "2026-12-12T08:08",
   "https://www.aressardegna.it/ap/procedura-di-stabilizzazione-18-mesi-per-il-personale-precario-del-comparto-del-ssn-profilo-assistente-informatico-area-degli-assistenti-per-n-1-unita-da-destinare-asl-oristano-03353/": "2026-12-12T08:08",
-  "https://www.aressardegna.it/ap/indizione-procedura-di-stabilizzazione-18-mesi-per-il-personale-precario-del-comparto-del-ssn-profilo-assistente-tecnico-perito-industriale-elettrico-asl-oristano-03352/": "2026-12-12T08:08"
+  "https://www.aressardegna.it/ap/indizione-procedura-di-stabilizzazione-18-mesi-per-il-personale-precario-del-comparto-del-ssn-profilo-assistente-tecnico-perito-industriale-elettrico-asl-oristano-03352/": "2026-12-12T08:08",
+  "https://www.aslgallura.it/ap/deliberazione-del-direttore-generale-n-1199-del-14-12-2026/": "2026-12-14T09:39",
+  "https://www.asl5oristano.it/ap/determinazione-dirigenziale-n-1051-del-14-12-2026/": "2026-12-14T09:39",
+  "https://www.asl5oristano.it/ap/determinazione-dirigenziale-n-1050-del-14-12-2026/": "2026-12-14T09:39",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1663-del-14-12-2026/": "2026-12-14T09:39",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1662-del-14-12-2026/": "2026-12-14T09:39",
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1661-del-14-12-2026/": "2026-12-14T09:39"
  },
  "aziende_inizializzate": [
   "AOU Sassari",
@@ -75986,20 +75992,56 @@
    "dal": "11.12.2026",
    "al": "21.12.2026",
    "ver": 2
+  },
+  "https://www.asl5oristano.it/ap/determinazione-dirigenziale-n-1051-del-14-12-2026/": {
+   "oggetto": "Liquidazione contributo spese di viaggio e soggiorno in favore di diversi assistiti per prestazioni sanitarie relative all’anno 2026 fruite fuori del territorio regionale, ai sensi della L.R. 26/91.",
+   "dal": "14.12.2026",
+   "al": "",
+   "ver": 2
+  },
+  "https://www.asl5oristano.it/ap/determinazione-dirigenziale-n-1050-del-14-12-2026/": {
+   "oggetto": "Liquidazione contributo spese di viaggio e soggiorno in favore dell’assistito XX per prestazioni sanitarie relative all’anno 2026 fruite al di fuori del territorio regionale, ai sensi della L.R. 26/91.",
+   "dal": "14.12.2026",
+   "al": "",
+   "ver": 2
+  },
+  "https://www.aslgallura.it/ap/deliberazione-del-direttore-generale-n-1199-del-14-12-2026/": {
+   "oggetto": "Adesione allo Studio clinico “Intervento personalizzato di esercizio fisico e nutrizione per migliorare gli outcomes nel tumore polmonare in stadio precoce: lo studio STARLighT” – Codice Protocollo: STARLighT Sperimentatore: Dott. Claudio Sini , SC Oncologia Medica del P.O. Giovanni Paolo II Promotore : Centro Ricerche Cliniche di Verona Srl CRO",
+   "dal": "14.12.2026",
+   "al": "29.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1663-del-14-12-2026/": {
+   "oggetto": "Aggiornamento obbligatorio PG/25640 del 09/11/2026",
+   "dal": "14.12.2026",
+   "al": "29.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1662-del-14-12-2026/": {
+   "oggetto": "Aggiornamento obbligatorio PG/28066 del 03/12/2026",
+   "dal": "14.12.2026",
+   "al": "29.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/determinazione-n-1661-del-14-12-2026/": {
+   "oggetto": "Aggiornamento obbligatorio PG/27857 del 02/12/2026",
+   "dal": "14.12.2026",
+   "al": "29.12.2026",
+   "ver": 2
   }
  },
  "ultima_lettura": {
-  "ASL 1 Sassari": "2026-12-14T06:09",
-  "ASL 2 Gallura": "2026-12-14T06:09",
-  "ASL 3 Nuoro": "2026-12-14T06:09",
-  "ASL 4 Ogliastra": "2026-12-14T06:09",
-  "ASL 5 Oristano": "2026-12-14T06:09",
-  "ASL 6 Medio Campidano": "2026-12-14T06:09",
-  "ASL 7 Sulcis Iglesiente": "2026-12-14T06:09",
-  "ASL 8 Cagliari": "2026-12-14T06:09",
-  "ARNAS G. Brotzu": "2026-12-14T06:09",
-  "AOU Sassari": "2026-12-14T06:09",
-  "AREUS": "2026-12-14T06:09",
-  "ARES Sardegna": "2026-12-14T06:09"
+  "ASL 1 Sassari": "2026-12-14T09:39",
+  "ASL 2 Gallura": "2026-12-14T09:39",
+  "ASL 3 Nuoro": "2026-12-14T09:39",
+  "ASL 4 Ogliastra": "2026-12-14T09:39",
+  "ASL 5 Oristano": "2026-12-14T09:39",
+  "ASL 6 Medio Campidano": "2026-12-14T09:39",
+  "ASL 7 Sulcis Iglesiente": "2026-12-14T09:39",
+  "ASL 8 Cagliari": "2026-12-14T09:39",
+  "ARNAS G. Brotzu": "2026-12-14T09:39",
+  "AOU Sassari": "2026-12-14T09:39",
+  "AREUS": "2026-12-14T09:39",
+  "ARES Sardegna": "2026-12-14T09:39"
  }
 }
