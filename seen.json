@@ -11167,7 +11167,23 @@
   "https://www.aressardegna.it/ap/selezione-pubblica-finalizzata-alla-formulazione-graduatoria-per-lassunzione-a-tempo-determinato-di-dirigenti-medici-igiene-degli-alimenti-e-della-nutrizione-aziende-ssr-03397/": "2026-12-16T08:03",
   "https://www.aressardegna.it/ap/mobilita-esterna-volontaria-a-carattere-regionale-ed-interregionale-tra-aziende-ed-enti-un-posto-d-m-di-direzione-medica-del-presidio-ospedaliero-asl-medio-campidano-03395/": "2026-12-16T08:03",
   "https://www.aressardegna.it/ap/mobilita-esterna-volontaria-ex-art-30-d-lgs-n-165-2001-a-carattere-regionale-ed-interregionale-tra-aziende-ed-enti-di-n-1-posto-dirigente-veterinario-siapz-asl-gallura-03391/": "2026-12-16T08:03",
-  "https://www.aressardegna.it/ap/spea-asl-cagliari-avviso-di-sostituzione-branca-radiologia-art-36-acn-2026/": "2026-12-16T08:03"
+  "https://www.aressardegna.it/ap/spea-asl-cagliari-avviso-di-sostituzione-branca-radiologia-art-36-acn-2026/": "2026-12-16T08:03",
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1262-del-16-12-2026-2/": "2026-12-16T09:57",
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1262-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1261-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1260-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1259-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1258-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.aslmediocampidano.it/ap/deliberazione-del-direttore-generale-n-972-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.aslmediocampidano.it/ap/deliberazione-del-direttore-generale-n-971-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.aslmediocampidano.it/ap/deliberazione-del-direttore-generale-n-970-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.arnasbrotzu.it/ap/rif-n-t-bs-prog-2024-28-codice-progetto-2024_11-programma-regionale-sardegna-fesr-2021-2027-priorita-5-sardegna-piu-sociale-e-inclusiva-ospedale-azione-5-5-2/": "2026-12-16T09:57",
+  "https://www.aousassari.it/ap/procedura-aperta-ai-sensi-degli-artt-71-e-187-comma-1-del-decreto-legislativo-31-marzo-2023-n-36-per-laffidamento-della-concessione-di-durata-quinquennale-degli-spazi-interni-e-della-r/": "2026-12-16T09:57",
+  "https://www.areus.sardegna.it/ap/determina-dirigenziale-n-399-del-16-dicembre-2026/": "2026-12-16T09:57",
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3403-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3402-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3401-del-16-12-2026/": "2026-12-16T09:57",
+  "https://www.aressardegna.it/ap/procedura-di-stabilizzazione-18-mesi-per-il-personale-precario-del-comparto-del-ssn-relativo-al-profilo-di-collaboratore-amministrativo-professionale-aou-sassari-03401-i/": "2026-12-16T09:57"
  },
  "aziende_inizializzate": [
   "AOU Sassari",
@@ -77575,20 +77591,116 @@
    "dal": "15.12.2026",
    "al": "",
    "ver": 2
+  },
+  "https://www.aslmediocampidano.it/ap/deliberazione-del-direttore-generale-n-972-del-16-12-2026/": {
+   "oggetto": "Autorizzazione a contrarre e contestuale affidamento diretto, ai sensi dell’art. 50, comma 1 , lett. b), D.Lgs. 36/2023 della fornitura e posa in opera di cartelli a bandiera, ad integrazione della segnaletica già installata presso le Case della Comunità di Sanluri, Lunamatrona, Arbus, Guspini e Villacidro CIG: BE332ED23A",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.aslmediocampidano.it/ap/deliberazione-del-direttore-generale-n-971-del-16-12-2026/": {
+   "oggetto": "Prosecuzione sino al 31 dicembre 2027 dei progetti di inserimento occupazionale di cui all’art. 29, comma 36, della Legge regionale n. 5 del 2015 e ss.mm.ii.",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.aslmediocampidano.it/ap/deliberazione-del-direttore-generale-n-970-del-16-12-2026/": {
+   "oggetto": "Fornitura e posa in opera di n. 3 nuove unità di trattamento aria (U.T.A.), in sostituzione di quelle esistenti, a servizio dei Poliambulatori aziendali di Via Bologna a Sanluri e di Viale Europa a Serramanna – Nomina del RUP e della struttura di supporto – Nomina del DEC – Autorizzazione a contrarre e approvazione del Quadro Economico.",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1262-del-16-12-2026-2/": {
+   "oggetto": "Autorizzazione a contrarre e contestuale presa d’atto riguardante la fornitura di gazebo e materiale vario, necessario alle esigenze della ASL 1 SASSARI - Progetto PNES.",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.aousassari.it/ap/procedura-aperta-ai-sensi-degli-artt-71-e-187-comma-1-del-decreto-legislativo-31-marzo-2023-n-36-per-laffidamento-della-concessione-di-durata-quinquennale-degli-spazi-interni-e-della-r/": {
+   "oggetto": "Procedura aperta, ai sensi degli artt. 71 e 187, comma 1, del Decreto legislativo 31 marzo 2023, n. 36, per l’affidamento della concessione di durata quinquennale degli spazi interni e della relativa gestione del servizio bar – caffetteria, piccola ristorazione, servizio di rivendita giornali, cosmetica e prodotti per l’igiene, presso la nuova ala sud dell’Ospedale Civile SS. Annunziata di Sassari. CUI: S02268260904202000010",
+   "dal": "14.12.2026",
+   "al": "01.02.2027",
+   "ver": 2
+  },
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1262-del-16-12-2026/": {
+   "oggetto": "Autorizzazione a contrarre e contestuale affidamento, ai sensi dell’art. 50, co. 1 lett. b) del D.lgs 36/2023, riguardante la fornitura del sistema Herloon Aesculap - B. Braun, necessario alle esigenze delle UU.OO. di Chirurgia della ASL 1 Sassari.",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1261-del-16-12-2026/": {
+   "oggetto": "Autorizzazione a contrarre e contestuale affidamento della fornitura annuale, ai sensi dell’ art.50, comma 1 lett.b) del D.Lgs.36/2023, di cannule tracheostomiche cuffiate Hi Lo,flangia mobile, armate Treacheosoft per paziente avente diritto, afferente alla SC Farmacia Territoriale della ASL Sassari mediante TD n.6969653 sul Me.Pa.di Consip Affidatario Medtronic Italia.CIG BE495EE798",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1260-del-16-12-2026/": {
+   "oggetto": "Rettifica Determinazione Dirigenziale n. 1197 del 27/11/2026 e autorizzazione a contrarre e contestuale affidamento, ai sensi dell’art. 50, co. 1 lett. b) del D.lgs. 36/2023, per rinnovo noleggi di ventiloterapia per pazienti afferenti al Distretto di Sassari - O.E. Vari.",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1259-del-16-12-2026/": {
+   "oggetto": "Autorizzazione a contrarre e contestuale affidamento, ai sensi dellart. 50, co. 1 lett. b) del D.lgs. 36/2023 per la fornitura di n. 2 Armadietti per liquidi infiammabili da destinare al centro di dialisi di Bono e di Thiesi- ASL Sassari",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.areus.sardegna.it/ap/determina-dirigenziale-n-399-del-16-dicembre-2026/": {
+   "oggetto": "Prestazioni aggiuntive per il personale della Dirigenza Sanitaria e del Comparto Sanitario: rendiconto competenze liquidate nel primo Semestre 2026.",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.asl1sassari.it/ap/determinazione-dirigenziale-n-1258-del-16-12-2026/": {
+   "oggetto": "Autorizzazione a contrarre e contestuale affidamento, ai sensi dell’ art 50 comma 1 lett.b) del D.Lgs.36/2023, della fornitura annuale per il 2027 del farmaco Norditropin Flexpro*SC 1 PEN 5 MG occorrente per una paziente del Distretto di Alghero e afferente alla SC Farmaceutica Territoriale della ASL di Sassari, mediante TD n.6721996 sul Mepa di Consip. Affidatario Novo Nordisk. CIG BE3064F07F.",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3403-del-16-12-2026/": {
+   "oggetto": "Aggiornamento al 10.12.2026 albo unico regionale di medici in libera professione per la copertura delle attività di emergenza e urgenza delle Aziende del SSR.",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.arnasbrotzu.it/ap/rif-n-t-bs-prog-2024-28-codice-progetto-2024_11-programma-regionale-sardegna-fesr-2021-2027-priorita-5-sardegna-piu-sociale-e-inclusiva-ospedale-azione-5-5-2/": {
+   "oggetto": "Rif. N.T. – BS PROG 2024 – 28. Codice Progetto 2024_11. PROGRAMMA REGIONALE SARDEGNA FESR 2021 – 2027. PRIORITÀ 5 SARDEGNA PIÙ SOCIALE E INCLUSIVA. OSPEDALE – AZIONE 5.5.2 – DGR 4/62 DEL 15/02/2024 – CODICE CUP C29I24000700009. Autorizzazione a contrarre e contestuale Aggiudicazione Procedura Negoziata senza bando, ai sensi dell’art. 76, comma 2 lett. b3), del D. Lgs. 36/2023, per la fornitura di n. 1 risonanza magnetica cerebrale portatile da destinare alla S.C. Radiologia dell’Arnas G. Brotzu. Operatore Economico Emmedi Instruments S.r.l. Importo complessivo pari a € 410.000,00 oltre Iva di legge. Codice CIG BD6BE51F58",
+   "dal": "16.12.2026",
+   "al": "31.01.2027",
+   "ver": 2
+  },
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3402-del-16-12-2026/": {
+   "oggetto": "Procedura di stabilizzazione 18 mesi per il personale precario del comparto del SSN relativo al profilo di Assistente Sanitario - Area dei Professionisti della Salute e dei Funzionari, per n. 1 unità da destinare alla ASL Gallura, ai sensi dell'art. 1 comma 268 Lett. B) della Legge n. 234/2021 e Legge Regione Sardegna n. 11/ 2022 e s.m.i. e Legge n. 199 del 30/12/2025 art. 1 comma 365.- Ammissione/Esclusione e approvazione elenchi.",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.aressardegna.it/ap/determinazione-dirigenziale-n-3401-del-16-12-2026/": {
+   "oggetto": "Indizione procedura di stabilizzazione 18 mesi per il personale precario del comparto del SSN relativo al profilo di Collaboratore Amministrativo Professionale - Area dei Professionisti della Salute e dei Funzionari, per n. 1 unità da destinare alla AOU Sassari, ai sensi dell'art. 1 comma 268 Lett. B) della Legge n. 234/2021 e Legge Regione Sardegna n. 11/ 2022 e s.m.i. e Legge n. 199 del 30/12/2025 art. 1 comma 365.",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
+  },
+  "https://www.aressardegna.it/ap/procedura-di-stabilizzazione-18-mesi-per-il-personale-precario-del-comparto-del-ssn-relativo-al-profilo-di-collaboratore-amministrativo-professionale-aou-sassari-03401-i/": {
+   "oggetto": "Indizione procedura di stabilizzazione 18 mesi per il personale precario del comparto del SSN relativo al profilo di Collaboratore Amministrativo Professionale - Area dei Professionisti della Salute e dei Funzionari, per n. 1 unità da destinare alla AOU Sassari, ai sensi dell'art. 1 comma 268 Lett. B) della Legge n. 234/2021 e Legge Regione Sardegna n. 11/ 2022 e s.m.i. e Legge n. 199 del 30/12/2025 art. 1 comma 365. Stato In svolgimento Non scaduti Tipologia Avvisi/Selezioni interne per il conferimento di incarichi Figura Professionale Area Amministrativa Inquadramento Categoria D Ente di riferimento AOU Sassari",
+   "dal": "16.12.2026",
+   "al": "31.12.2026",
+   "ver": 2
   }
  },
  "ultima_lettura": {
-  "ASL 1 Sassari": "2026-12-16T08:03",
-  "ASL 2 Gallura": "2026-12-16T08:03",
-  "ASL 3 Nuoro": "2026-12-16T08:03",
-  "ASL 4 Ogliastra": "2026-12-16T08:03",
-  "ASL 5 Oristano": "2026-12-16T08:03",
-  "ASL 6 Medio Campidano": "2026-12-16T08:03",
-  "ASL 7 Sulcis Iglesiente": "2026-12-16T08:03",
-  "ASL 8 Cagliari": "2026-12-16T08:03",
-  "ARNAS G. Brotzu": "2026-12-16T08:03",
-  "AOU Sassari": "2026-12-16T08:03",
-  "AREUS": "2026-12-16T08:03",
-  "ARES Sardegna": "2026-12-16T08:03"
+  "ASL 1 Sassari": "2026-12-16T09:57",
+  "ASL 2 Gallura": "2026-12-16T09:57",
+  "ASL 3 Nuoro": "2026-12-16T09:57",
+  "ASL 4 Ogliastra": "2026-12-16T09:57",
+  "ASL 5 Oristano": "2026-12-16T09:57",
+  "ASL 6 Medio Campidano": "2026-12-16T09:57",
+  "ASL 7 Sulcis Iglesiente": "2026-12-16T09:57",
+  "ASL 8 Cagliari": "2026-12-16T09:57",
+  "ARNAS G. Brotzu": "2026-12-16T09:57",
+  "AOU Sassari": "2026-12-16T09:57",
+  "AREUS": "2026-12-16T09:57",
+  "ARES Sardegna": "2026-12-16T09:57"
  }
 }
